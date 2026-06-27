@@ -1,0 +1,11 @@
+Duration: 9.598 sec
+
+TCP:
+  Sent pkts: 19 | Recv pkts: 11 | Loss: 42.11%
+  Throughput: 0.0087 Mbps
+
+UDP (CBR):
+  Sent pkts: 2376 | Recv pkts: 1184 | Loss: 50.17%
+  Throughput: 0.9869 Mbps
+
+Jain Fairness (TCP vs UDP): 0.5088
